@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Fitness Club | Weekly Schedule</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="table">
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">APEX<span>FITNESS</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Classes</a></li>
+          <li><a href="instructor.html">Instructor Profile</a></li>
+          <li><a href="membership.html">Membership Form</a></li>
+          <li><a href="schedule.html" class="active">Weekly Schedule</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="schedule-section">
+      <h1>Weekly Class Schedule</h1>
+      <p class="subtitle">Review all weekly sessions across studios. Click any instructor name to view their profile.</p>
+
+      <div class="filter-bar">
+        <label for="dayFilter">Filter by Day:</label>
+        <select id="dayFilter">
+          <option value="all">All Days</option>
+          <option value="Monday">Monday</option>
+          <option value="Tuesday">Tuesday</option>
+          <option value="Wednesday">Wednesday</option>
+          <option value="Thursday">Thursday</option>
+          <option value="Friday">Friday</option>
+          <option value="Saturday">Saturday</option>
+        </select>
+      </div>
+
+      <div class="table-responsive">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Time</th>
+              <th>Class / Branch</th>
+              <th>Instructor</th>
+              <th>Studio</th>
+              <th>Difficulty</th>
+              <th>Capacity</th>
+            </tr>
+          </thead>
+          <tbody id="scheduleBody">
+            <!-- Rendered dynamically by script.js -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Apex Fitness Club. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

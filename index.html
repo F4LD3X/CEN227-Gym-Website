@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Fitness Club | Classes & Branches</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="list">
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">APEX<span>FITNESS</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Classes</a></li>
+          <li><a href="instructor.html">Instructor Profile</a></li>
+          <li><a href="membership.html">Membership Form</a></li>
+          <li><a href="schedule.html">Weekly Schedule</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Explore Our Fitness Classes & Branches</h1>
+      <p>Select a discipline below to inspect its certified instructor profile and apply for membership.</p>
+      <div class="filter-bar">
+        <label for="levelFilter">Filter by Difficulty:</label>
+        <select id="levelFilter">
+          <option value="all">All Levels</option>
+          <option value="Beginner">Beginner</option>
+          <option value="Intermediate">Intermediate</option>
+          <option value="Advanced">Advanced</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="classesGrid" class="cards-grid" aria-live="polite">
+      <!-- Rendered dynamically by script.js -->
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Apex Fitness Club. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

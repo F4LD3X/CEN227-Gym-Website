@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Fitness Club | Membership Application</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="form">
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">APEX<span>FITNESS</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Classes</a></li>
+          <li><a href="instructor.html">Instructor Profile</a></li>
+          <li><a href="membership.html" class="active">Membership Form</a></li>
+          <li><a href="schedule.html">Weekly Schedule</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="form-section">
+      <h1>Membership Application Form</h1>
+      <p class="subtitle">Complete the form below to register for your chosen branch and training plan.</p>
+
+      <form id="membershipForm" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" name="fullName" placeholder="e.g., Alex Morgan" />
+          <small class="error-msg" id="fullNameError"></small>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="alex@example.com" />
+            <small class="error-msg" id="emailError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" placeholder="5551234567" />
+            <small class="error-msg" id="phoneError"></small>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="selectedClass">Preferred Branch / Class *</label>
+            <select id="selectedClass" name="selectedClass">
+              <option value="">-- Select a Class --</option>
+              <!-- Options populated dynamically via script.js -->
+            </select>
+            <small class="error-msg" id="selectedClassError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="planType">Membership Duration *</label>
+            <select id="planType" name="planType">
+              <option value="">-- Select Duration --</option>
+              <option value="1 Month ($49)">1 Month ($49)</option>
+              <option value="3 Months ($129)">3 Months ($129)</option>
+              <option value="12 Months ($449)">12 Months ($449)</option>
+            </select>
+            <small class="error-msg" id="planTypeError"></small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="fitnessGoal">Fitness Goal & Health Notes</label>
+          <textarea id="fitnessGoal" name="fitnessGoal" rows="3" placeholder="Tell us about your fitness goals or any injuries..."></textarea>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <input type="checkbox" id="terms" name="terms" />
+          <label for="terms">I agree to the gym rules, safety guidelines, and membership terms. *</label>
+        </div>
+        <small class="error-msg" id="termsError"></small>
+
+        <button type="submit" class="btn btn-primary btn-block">Submit Application</button>
+      </form>
+
+      <div id="formResult" class="result-box hidden" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Apex Fitness Club. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
